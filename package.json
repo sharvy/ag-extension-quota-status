@@ -1,0 +1,53 @@
+{
+  "name": "ag-quota-status-lightweight",
+  "displayName": "Antigravity Quota Status (Lightweight)",
+  "description": "A lightweight extension to monitor Antigravity AI quota and display it in the status bar.",
+  "version": "0.1.0",
+  "publisher": "sharvyahmed",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sharvyahmed/ag-extension-quota-status.git"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ag-quota.refresh",
+        "title": "AG Quota: Refresh Now"
+      }
+    ],
+    "configuration": {
+      "title": "Antigravity Quota (Lightweight)",
+      "properties": {
+        "agQuota.pollingInterval": {
+          "type": "integer",
+          "default": 120,
+          "description": "Polling interval in seconds (minimum 30)",
+          "minimum": 30
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "18.x",
+    "typescript": "^5.1.3"
+  }
+}

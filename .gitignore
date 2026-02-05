@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Compilation output
+out/
+
+# VSIX packages
+*.vsix
+
+# Tool versions and logs
+.tool-versions
+*.log
+
+# VS Code
+.vscode/
+.history/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+debug_extension.js

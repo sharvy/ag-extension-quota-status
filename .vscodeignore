@@ -1,0 +1,8 @@
+.vscode
+.git
+.gitignore
+task.md
+src/
+tsconfig.json
+.tool-versions
+debug_extension.js
